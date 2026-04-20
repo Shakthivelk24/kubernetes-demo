@@ -1,0 +1,10 @@
+minikube service kubernetes-demo-api
+kubectl get services
+kubectl get pods -w
+kubectl apply -f k8s/
+kubectl cluster-info
+kubectl get nodes 
+minikube start
+docker push shakthivelk24/kubernetes-demo-app:latest
+docker tag kubernetes-demo-app:latest shakthivelk24/kubernetes-demo-app:latest
+docker compose up --build
